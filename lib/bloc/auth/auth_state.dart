@@ -1,5 +1,5 @@
 
-import 'package:mytravely_assessmen/models/user.dart';
+import 'package:mytravely_assessment/models/user.dart';
 
 abstract class AuthState {}
 

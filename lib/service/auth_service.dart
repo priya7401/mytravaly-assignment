@@ -1,8 +1,8 @@
 import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:google_sign_in/google_sign_in.dart';
-import 'package:mytravely_assessmen/models/user.dart';
-import 'package:mytravely_assessmen/utils/app_env.dart';
+import 'package:mytravely_assessment/models/user.dart';
+import 'package:mytravely_assessment/utils/app_env.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class AuthService {

@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:mytravely_assessmen/service/auth_service.dart';
-import 'package:mytravely_assessmen/bloc/auth/auth_bloc.dart';
-import 'package:mytravely_assessmen/bloc/auth/auth_event.dart';
-import 'package:mytravely_assessmen/bloc/auth/auth_state.dart';
-import 'package:mytravely_assessmen/views/login_page.dart';
-import 'package:mytravely_assessmen/views/home_page.dart';
+import 'package:mytravely_assessment/service/auth_service.dart';
+import 'package:mytravely_assessment/bloc/auth/auth_bloc.dart';
+import 'package:mytravely_assessment/bloc/auth/auth_event.dart';
+import 'package:mytravely_assessment/bloc/auth/auth_state.dart';
+import 'package:mytravely_assessment/views/login_page.dart';
+import 'package:mytravely_assessment/views/home_page.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
 
 void main() async {

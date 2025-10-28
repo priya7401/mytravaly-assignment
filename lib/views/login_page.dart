@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:mytravely_assessmen/bloc/auth/auth_bloc.dart';
-import 'package:mytravely_assessmen/bloc/auth/auth_event.dart';
-import 'package:mytravely_assessmen/bloc/auth/auth_state.dart';
+import 'package:mytravely_assessment/bloc/auth/auth_bloc.dart';
+import 'package:mytravely_assessment/bloc/auth/auth_event.dart';
+import 'package:mytravely_assessment/bloc/auth/auth_state.dart';
 
 class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});

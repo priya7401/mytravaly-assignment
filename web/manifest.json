@@ -1,6 +1,6 @@
 {
-    "name": "mytravely_assessmen",
-    "short_name": "mytravely_assessmen",
+    "name": "mytravely_assessment",
+    "short_name": "mytravely_assessment",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
